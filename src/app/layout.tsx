@@ -27,9 +27,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased m-3`}
       >
-        <header>
+        <header >
           <Button variant="contained" >
             <Link href="/">Back to Home🏠</Link>
           </Button>

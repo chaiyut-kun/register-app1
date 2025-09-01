@@ -1,14 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Button } from "@mui/material";
+import { Button, Grid } from "@mui/material";
 
 export default function Home() {
   return (
-      <div>
-      <h1>Helloworld</h1>
-      <Button variant="contained">
-        <Link href="/sign-in">Sign-In</Link>
-      </Button>
-    </div>
+      <>
+        <Button sx={{mt:3}} variant="contained">
+          <Link href="/sign-in">Sign-In</Link>
+        </Button>
+      </>
   );
 }
